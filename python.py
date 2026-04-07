@@ -1,5 +1,5 @@
 def add(a,b):
-    return 10
+    return a+b
 
 
 def multiply(a,b):
