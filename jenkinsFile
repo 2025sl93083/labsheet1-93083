@@ -25,7 +25,7 @@ pipeline {
                 echo 'Running tests...'
                 sh '''
                 python3 -c "
-from calculator import add, multiply, subtract, divide
+from python import add, multiply, subtract, divide
  
 assert add(2,3) == 5
 assert multiply(2,3) == 6
